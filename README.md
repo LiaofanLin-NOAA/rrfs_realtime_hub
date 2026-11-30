@@ -7,6 +7,7 @@ This repository provides personal technical notes and links to RRFS real-time pr
 ## RRFSv2 Real-Time Prototype Experiments
 
 - **RRFSv2X**: Baseline real-time prototype, including deterministic and ensemble runs.
+  - `/scratch3/BMC/rtwrfruc/RRFSv2X/NCO_dirs/RRFSv2X/exp`
 - **RRFSv2b**: Deterministic and ensemble runs, focusing on atmospheric blending.
   - `/gpfs/f6/bil-fire10-oar/world-shared/mhu/rrfsv2b/RRFSv2b/exp`
 - **RRFSv2c**: Deterministic experiment focusing on the Noah-MP land surface model; currently uses background-error covariance from the RRFSv2b ensemble.
