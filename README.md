@@ -12,6 +12,7 @@ This repository provides personal technical notes and links to RRFS real-time pr
 - **RRFSv2c**: Deterministic experiment focusing on the Noah-MP land surface model; currently uses background-error covariance from the RRFSv2b ensemble.
   - `/gpfs/f6/bil-pmp/world-shared/llin/rrfsv2c/RRFSv2c/exp`
 - **RRFSv2s**: Prototype experiment focusing on smoke and dust.
+  - `/gpfs/f6/bil-fire2-oar/world-shared/Eric.James/rrfsv2s/RRFSv2s/exp`
 
 
 ## Real-Time Monitoring & Diagnostics (by GSL and Collaborators)
