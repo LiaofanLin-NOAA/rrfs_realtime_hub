@@ -23,6 +23,18 @@ This repository provides personal technical notes and links to RRFS real-time pr
 - [LINK](https://rapidrefresh.noaa.gov/pyDAmonitor/rrfsv2x/mostrecent/) **RRFSv2X pyDAmonitor**: Real-time data assimilation diagnostics, including observation counts, minimization, and JEDI configurations and logs.
 
 
+## Real-Time RRFSv2c Verification & Graphics (by GSL and Collaborators)
+
+- [LINK](https://rapidrefresh.noaa.gov/hrrr/MPAS/Welcome.cgi?dsKey=mpas_rrfsv2c_gaea) **RRFSv2c Graphics** — Real-time forecast graphics for the RRFSv2c experiment on Gaea.
+- [LINK](https://gsl.noaa.gov/mats/) **RRFSv2c Forecast Verification** — Select `RRFSv2C` under **Data Source** in NOAA GSL’s Model Analysis Tool Suite (MATS).  The following are available: 
+  - [LINK](https://gsl.noaa.gov/mats/upperair) `Upper Air (RAOBs/AMDAR)`
+  - [LINK](https://gsl.noaa.gov/mats/ceil-vis) `Ceiling and Visibility (METAR)`
+  - [LINK](https://gsl.noaa.gov/mats/surface) `Surface (METAR)`
+  - [LINK](https://gsl.noaa.gov/mats/precipAccum) `24 Hour / Sub 24 Hour Precipitation (StageIV)`
+  - [LINK](https://gsl.noaa.gov/mats/precipitation1hr) `1 Hour Precipitation (MRMS)`
+  - [LINK](https://gsl.noaa.gov/mats/radar) `Radar (MRMS)`
+
+
 ## Real-Time Monitoring & Diagnostics (Developed/Maintained by Me)
 
 - **RRFS Ensemble Monitor**: Near-real-time monitoring of ensemble statistics for near-surface and soil variables.
